@@ -192,7 +192,7 @@ function finishExam(auto){
    '<p class="muted">Tiempo usado: <b style="color:#e2e8f0">'+fmt(st.base)+'</b> de 30:00 · Contestadas: <b style="color:#e2e8f0">'+nAnswered()+' de '+Q.length+'</b> · Marcadas: '+fl+'</p>'+
    '<table><thead><tr><th>Dominio</th><th>Preguntas</th><th>Tiempo total</th></tr></thead><tbody>'+
    Object.keys(dom).map(k=>'<tr><td>'+k+'</td><td>'+dom[k][0]+'</td><td>'+fmt(dom[k][1]*1000)+'</td></tr>').join("")+'</tbody></table>'+
-   '<p class="muted">Ya está calificado. Revisa tus respuestas y luego regresa al Inicio: ahí verás tu ruta ajustada.</p><div class="nav"><a class="btn" href="diagnostico-revision.html" style="text-decoration:none">Ver mi calificación y respuestas</a></div>'+
+   '<p class="muted">Ya está calificado. Revisa tus respuestas y luego regresa al Inicio: ahí verás tu ruta ajustada.</p><div style="margin:14px 0;padding:14px 16px;border-radius:12px;background:#1e2a44;border-left:4px solid #ff9900"><b style="color:#ff9900">Listo, ya terminaste el diagnóstico.</b><p class="muted" style="margin:6px 0 0">Tus resultados ya se guardaron y Jair recibió el aviso. En breve te prepara un plan con ejercicios hechos a partir de tus errores. Mientras tanto, revisa tu calificación y regresa al Inicio para ver tu ruta.</p></div><div class="nav"><a class="btn" href="diagnostico-revision.html" style="text-decoration:none">Ver mi calificación y respuestas</a></div>'+
    '<div class="nav"><span class="sp"></span><button class="btn sec" id="sv">Guardar archivo</button><button class="btn" id="cp">Copiar resultados</button></div><div id="msg" role="status"></div></div>';
   document.getElementById("timer").textContent="Fin";
   const msg=t=>document.getElementById("msg").textContent=t;
